@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>스윙 관찰</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" media="(prefers-color-scheme:light)" content="#f4f5f7">
+<meta name="theme-color" media="(prefers-color-scheme:dark)" content="#0b0c0e">
+<meta name="robots" content="noindex,nofollow">
+</head><body class="locked">
+<main id="lock" hidden><form id="lf"><h1>비밀번호를 넣어 주세요</h1><p class="sub">이 핸드폰에서는 처음 한 번만 넣으면 돼요.</p><label for="pw">비밀번호</label><input id="pw" type="password" autocomplete="current-password" autocapitalize="off" spellcheck="false"><label class="see"><input id="see" type="checkbox">글자 보기</label><p id="le" class="err" role="alert"></p><button class="main wide" id="lb">열기</button></form></main>
+<header>
+ <div><h1 id="ttl">홈</h1><p id="asof">자료를 불러오는 중이에요</p></div>
+ <div class="seg" id="mk" role="group" aria-label="나라 고르기"><button type="button" data-mk="kr" aria-pressed="true">한국</button><button type="button" data-mk="us" aria-pressed="false">미국</button></div>
+</header>
+<p class="off" id="off" hidden>인터넷이 끊겨 마지막으로 받은 자료를 보여 줘요.</p>
+<p class="off" id="late" role="status" hidden></p>
+<main id="home" class="view"></main>
+<main id="find" class="view" hidden>
+ <div class="seek"><input id="q" type="search" placeholder="종목 이름이나 코드로 찾기" aria-label="종목 이름이나 코드" autocomplete="off"></div>
+ <div id="ideas" class="chips" role="group" aria-label="이런 종목 찾기"></div>
+ <p id="why" class="hint"></p>
+ <div class="bar"><p id="cnt" aria-live="polite"></p><label for="sec"><span class="vh">업종</span><select id="sec"></select></label><label for="sort"><span class="vh">순서</span><select id="sort"><option value="sc">순위 높은 순</option><option value="amt">거래 많은 순</option><option value="d">오늘 많이 오른 순</option><option value="-d">오늘 많이 내린 순</option><option value="m">한 달 많이 오른 순</option><option value="cap">큰 회사 순</option></select></label></div>
+ <section class="card list" id="list"></section><button id="more" type="button" class="wide" hidden>더 보기</button>
+</main>
+<main id="mine" class="view" hidden></main>
+<main id="etc" class="view" hidden></main>
+<nav id="tabs" aria-label="화면 고르기">
+ <a href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7v9h-5.5v-6h-5v6H4z"/></svg>홈</a>
+ <a href="#find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>찾기</a>
+ <a href="#mine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.8 2.6 5.2 5.7.8-4.1 4 1 5.7-5.2-2.7-5.2 2.7 1-5.7-4.1-4 5.7-.8z"/></svg>관심</a>
+ <a href="#etc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>더보기</a>
+</nav>
+<dialog id="dlg" aria-labelledby="dn"></dialog>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>
